@@ -17,4 +17,4 @@ Python • Java • JavaScript • React.js • Node.js • Express.js • FastA
 
 ### 📫 Connect
 📧 sanjaygv47@gmail.com  
-💼 LinkedIn: linkedin.com/in/YOUR_LINKEDIN
+💼 LinkedIn: https://www.linkedin.com/in/sanjay-g-v-0589b2299/
