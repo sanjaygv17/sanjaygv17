@@ -5,7 +5,7 @@
 🎓 B.E. CSE (Data Science) @ DSATM
 
 ### 🚀 Tech Stack
-Python • Java • JavaScript • React.js • Node.js • Express.js • FastAPI • MongoDB • MySQL • XGBoost
+Python • Java • JavaScript • React.js • Node.js • Express.js • FastAPI • MongoDB • MySQL 
 
 ### 📌 Projects
 - 🤖 Smart Inventory Management System
